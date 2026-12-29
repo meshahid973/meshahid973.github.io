@@ -1,19 +1,19 @@
 {
   "username": "meshahid973",
   "user_id": "39623453",
-  "rank": 372882,
+  "rank": 373000,
   "country": "BH",
   "country_rank": 110,
   "pp": 2679.3,
-  "accuracy": 94.82073974609375,
-  "playcount": 13995,
-  "level": 98.3903,
-  "total_seconds_played": 902911,
+  "accuracy": 94.8207015991211,
+  "playcount": 14007,
+  "level": 98.395,
+  "total_seconds_played": 903779,
   "grades": {
     "ss": 12,
     "s": 178,
     "a": 454
   },
-  "updated_at": "2026-12-28T15:02:50.449Z",
+  "updated_at": "2026-12-29T01:21:15.844Z",
   "error": false
 }
